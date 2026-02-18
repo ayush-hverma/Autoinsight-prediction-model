@@ -37,5 +37,5 @@ jobs:
           name: car-price-model
           path: |
             ml/models/
-            metrics.json
+            ml/models/metrics.json
           if-no-files-found: warn
